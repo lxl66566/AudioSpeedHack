@@ -2157,9 +2157,9 @@ dependencies = [
 
 [[package]]
 name = "windows-env"
-version = "0.3.0"
+version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8e3f1353cfed99689642b06de27eb78852c21db980202175768c0c6885b26959"
+checksum = "9ee222ba6206d47f14b3a56797ac7ce2a45fcba279d42d02e39b67a90508f5cf"
 dependencies = [
  "thiserror 2.0.21",
  "windows",
