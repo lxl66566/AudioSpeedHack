@@ -1019,11 +1019,19 @@ dependencies = [
 
 [[package]]
 name = "once-fn"
-version = "0.2.1"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cc3537c49574aefd7911d17ccf83d82a3c9642242b844c1641521d964fcc1d5a"
+checksum = "5be05cff9b3a57357bfaa4fc48439bfd0300196e073ebcc7e7f506fc4ddfca16"
 dependencies = [
- "heck",
+ "once-fn-macros",
+]
+
+[[package]]
+name = "once-fn-macros"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2aee6d5a8b0648ab8aca38a129d222738986d04faa8cd6d3292b57c35ca0ac8f"
+dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.119",
