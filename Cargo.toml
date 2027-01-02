@@ -12,13 +12,13 @@ categories  = ["command-line-utilities", "games", "multimedia::audio"]
 [dependencies]
 anyhow               = "1"
 clap                 = { version = "4.6", features = ["derive"] }
-config-file2         = "0.7"
+config-file2         = "0.8"
 crossterm            = "0.29.0"
 goblin               = "0.10"
 include_assets       = { version = "1.0.0", default-features = false, features = ["zstd"] }
 log                  = "0.4"
-once-fn              = "0.2.1"
-pretty_env_logger    = "0.5.0"
+once-fn              = "0.3"
+pretty_env_logger    = "0.6"
 ratatui              = { version = "0.30.2", default-features = false, features = [
   "crossterm",
   "layout-cache",
@@ -28,11 +28,11 @@ ratatui              = { version = "0.30.2", default-features = false, features 
 serde                = "1"
 strum                = "0.28"
 strum_macros         = "0.28"
-windows-env          = "0.3.0"
+windows-env          = "0.3"
 windows_registry_obj = "0.2"
 
 [dev-dependencies]
-unicode-width = "0.2.2"
+unicode-width = "0.2.3"
 
 [lints.clippy]
 all                     = { level = "warn", priority = -1 }
